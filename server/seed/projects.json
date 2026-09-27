@@ -1,66 +1,9 @@
 [
   {
-    "emoji": "🥗",
-    "name": "FreshBite",
-    "zh": "一个简单的食物订购网页：React 19 + TypeScript 店面，ASP.NET Core 9 + FormCMS 无头后端，SQLite，单容器 Docker 部署。",
-    "en": "A simple food-ordering web app: React 19 + TypeScript storefront, ASP.NET Core 9 + FormCMS headless backend, SQLite, single-container Docker deploy.",
-    "tech": [
-      "React 19",
-      "TypeScript",
-      "ASP.NET Core",
-      "FormCMS",
-      "Docker"
-    ],
-    "url": "https://github.com/kormorsa/quickmeal-stack",
-    "date": "2026-08"
-  },
-  {
-    "emoji": "📝",
-    "name": "kormorsa · blog",
-    "zh": "你正在看的这个站：Vue 3 + Vite 驱动的 Markdown 博客，毛玻璃 UI，GitHub Pages 自动部署。",
-    "en": "This very site: a Vue 3 + Vite Markdown blog with a glassmorphism UI, auto-deployed to GitHub Pages.",
-    "tech": [
-      "Vue 3",
-      "TypeScript",
-      "Vite",
-      "GitHub Pages"
-    ],
-    "url": "https://github.com/kormorsa/dev-notes",
-    "date": "2026-08"
-  },
-  {
-    "emoji": "🧩",
-    "name": "FormCMS",
-    "zh": "开源无头 CMS：ASP.NET Core + React，REST / GraphQL 双 API，内置 GrapesJS 页面设计器。",
-    "en": "Open-source headless CMS: ASP.NET Core + React, dual REST / GraphQL APIs, built-in GrapesJS page designer.",
-    "tech": [
-      "C#",
-      "ASP.NET Core",
-      "React",
-      "GraphQL"
-    ],
-    "url": "https://github.com/kormorsa/korm-cms",
-    "date": "2025"
-  },
-  {
-    "emoji": "🔓",
-    "name": "vuln-bite",
-    "zh": "故意留漏洞的食物订购靶场：3 个真实漏洞（硬编码凭证 / IDOR / 默认管理员密码），附攻击指南与修复分支，配合博客 writeup 形成攻防闭环。",
-    "en": "A deliberately vulnerable FreshBite variant — 3 real vulnerabilities with exploit guides and fix branches. A security training ground.",
-    "tech": [
-      "Security",
-      "React",
-      "ASP.NET Core",
-      "Docker"
-    ],
-    "url": "https://github.com/kormorsa/appsec-order-lab",
-    "date": "2026-08"
-  },
-  {
     "emoji": "🪟",
-    "name": "win-kernel-lab",
-    "zh": "原创 Windows 内核实验室：进程监控 / 内存读写 / ETW 仪表盘 / 文件过滤四个驱动级 PoC，全部 MSVC 实测编译通过。",
-    "en": "Original Windows kernel lab — four compile-verified PoCs: process watch, memory RW, ETW live dashboard and a minifilter.",
+    "name": "nt-kernel-pocs",
+    "zh": "Windows 内核实验室：进程监控 / 内存读写 / ETW 仪表盘 / 文件过滤四个驱动级 PoC，全部 MSVC 实测编译通过。",
+    "en": "Windows kernel driver research & compile-verified PoCs: process creation callbacks, memory RW, ETW live dashboard, and minifilter.",
     "tech": [
       "C",
       "C++",
@@ -71,10 +14,38 @@
     "date": "2025"
   },
   {
+    "emoji": "🔓",
+    "name": "appsec-order-lab",
+    "zh": "故意留漏洞的 Web 靶场：3 个真实漏洞（硬编码凭证 / IDOR / 默认管理员密码），附攻击复现与修复分支。",
+    "en": "Intentionally vulnerable web ordering lab — 3 real vulnerabilities with exploit walkthroughs and remediation branches.",
+    "tech": [
+      "Security",
+      "React",
+      "ASP.NET Core",
+      "Docker"
+    ],
+    "url": "https://github.com/kormorsa/appsec-order-lab",
+    "date": "2026-08"
+  },
+  {
+    "emoji": "🧩",
+    "name": "korm-cms",
+    "zh": "开源无头 CMS：ASP.NET Core + React，REST / GraphQL 双 API，内置可视化页面设计器。",
+    "en": "Open-source headless CMS: ASP.NET Core + React, dual REST / GraphQL APIs, built-in visual page builder.",
+    "tech": [
+      "C#",
+      "ASP.NET Core",
+      "React",
+      "GraphQL"
+    ],
+    "url": "https://github.com/kormorsa/korm-cms",
+    "date": "2025"
+  },
+  {
     "emoji": "🎬",
-    "name": "vidhub",
-    "zh": "自托管视频床：流式上传、Range 分段秒播、独立播放页与嵌入码，Vue 3 + 零依赖 Node 单容器。",
-    "en": "Self-hosted video bed — streaming uploads, Range/206 playback, player pages and embed codes. Vue 3 + zero-dep Node in one container.",
+    "name": "stream-bed",
+    "zh": "轻量自托管视频流服务：流式分片上传、HTTP 206 Range 分段秒播、独立分享播放页，Vue 3 + 零依赖 Node 单容器。",
+    "en": "Lightweight self-hosted video streaming server — chunked uploads, Range/206 playback, shareable player pages. Vue 3 + zero-dep Node.",
     "tech": [
       "Vue 3",
       "Node.js",
@@ -82,6 +53,34 @@
       "Streaming"
     ],
     "url": "https://github.com/kormorsa/stream-bed",
+    "date": "2026-08"
+  },
+  {
+    "emoji": "🥗",
+    "name": "quickmeal-stack",
+    "zh": "全栈订餐应用：React 19 + TypeScript 前端，ASP.NET Core 9 无头后端，SQLite，单容器 Docker 部署。",
+    "en": "Full-stack food-ordering web app: React 19 + TypeScript storefront, ASP.NET Core 9 headless backend, SQLite, single-container Docker.",
+    "tech": [
+      "React 19",
+      "TypeScript",
+      "ASP.NET Core",
+      "Docker"
+    ],
+    "url": "https://github.com/kormorsa/quickmeal-stack",
+    "date": "2026-08"
+  },
+  {
+    "emoji": "📝",
+    "name": "dev-notes",
+    "zh": "技术笔记与研究博客：Vue 3 + TypeScript + Vite 驱动的 Markdown 笔记站。",
+    "en": "Engineering notes and security research blog built with Vue 3, TypeScript, and Vite.",
+    "tech": [
+      "Vue 3",
+      "TypeScript",
+      "Vite",
+      "GitHub Pages"
+    ],
+    "url": "https://github.com/kormorsa/dev-notes",
     "date": "2026-08"
   }
 ]

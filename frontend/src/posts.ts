@@ -95,12 +95,16 @@ export const coverHue = (seed: string): number => {
 const TAG_EMOJI: Record<string, string> = {
   kernel: '🪟',
   windows: '🪟',
+  kvm: '🐧',
+  hypervisor: '🛡️',
+  reversing: '🔬',
+  ebpf: '🐝',
   react: '⚛️',
   vue: '💚',
   meta: '📝',
   'aspnet-core': '🟪',
   docker: '🐳',
-  formcms: '🧩',
+  'korm-cms': '🧩',
   security: '🔐',
   go: '🐹',
 }
